@@ -3,3 +3,5 @@
 *Would it be interesting/advantageous to begin with characters who don't appear in the Iliad text?
 
 *Should we look at certain keywords that we would expect when describing relationships between characters? 
+
+*Would it be effective to begin making rough genealogies of characters based on Apollodorus and/or Hyginus? 
