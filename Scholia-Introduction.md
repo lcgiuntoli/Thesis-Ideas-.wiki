@@ -6,7 +6,7 @@ In this image, the name “Io” (found in the center, to the left of  “Zeus�
 
 However, not every connection in the network is easily explainable, such as in this example:
 
-![](<iframe src="https://drive.google.com/file/d/1xv5R7vKDC1X22M2QupuyC5yvWCbsdoW3/preview" width="640" height="480"></iframe>)
+![](https://raw.githubusercontent.com/lcgiuntoli/Thesis-Ideas-/master/Achilles-Typhon%3AMap.png)
 
 The character Typhon is connected to only one other in the entire network: Achilles. However, there does not seem to be a specific mythological precedence for this, at least not in any of the more popular renditions. One would probably expect Typhon to connect to such characters as Zeus (his famous opponent), Gaia (his mother), or perhaps Echidna (his wife). Typhon is a primordial monster while Achilles is an epic hero whose story occurs during the Trojan War, making it hard to see where the two would coincide. Since the relation is not apparent, we will have to search for “Typhon” in our scholia text and see under what circumstances it appears with “Achilles.” 
 
