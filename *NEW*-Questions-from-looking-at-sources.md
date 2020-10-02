@@ -5,3 +5,7 @@
 *Should we assign a precise genre and time period to νεώτεροι? 
 
 *Some of the indexed line numbers seem to be off 
+
+*Who is Lycastus? 
+
+*Any luck with Cleitophon? 
