@@ -8,8 +8,8 @@
 
 *Some of the indexed line numbers seem to be off 
 
-*Who is Lycastus? 
+*Who is Lycastus? (Place name, update with Dionysius)
 
-*Do we have any information on Nicias? 
+*Do we have any information on Nicias? (Homeric scholar who appears in Herodian) 
 
-*Any luck with Cleitophon? 
+*Any luck with Cleitophon? (Writes about a cult in Caria) 
